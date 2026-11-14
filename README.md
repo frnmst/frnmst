@@ -21,7 +21,7 @@ Here is some of my work:
 I am available for remote, fully distributed roles, such as retainers. If your team likes [clean code, testing, and
 documentation](https://fiverr.com/franco_masotti), let's talk.
 
-Some study repos are [md-toc](https://github.com/frnmst/md-toc) and [fpyutils](https://github.com/frnmst/fpyutils).
+Some study repos are [md-toc](https://github.com/frnmst/md-toc) and [fpyutils](https://github.com/frnmst/fpyutils), both packaged and available officially in Debian and NixOS.
 
 ### Some feedback
 
