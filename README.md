@@ -31,7 +31,7 @@ Some study repos are [md-toc](https://github.com/frnmst/md-toc) and [fpyutils](h
 
 ### Get in touch
 
-- [📧 contact email](mailto://solvecomputersciencecollabs+hire-me@gmail.com)
+- [📧 solvecomputersciencecollabs+hire-me@gmail.com](mailto:solvecomputersciencecollabs+hire-me@gmail.com)
 
 ## Recent interests
 
