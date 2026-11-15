@@ -21,11 +21,11 @@ Here is some of my work:
 I am available for remote, fully distributed roles, such as retainers. If your team likes [clean code, testing, and
 documentation](https://fiverr.com/franco_masotti), let's talk.
 
-Some study repos are [md-toc](https://github.com/frnmst/md-toc) and [fpyutils](https://github.com/frnmst/fpyutils), both packaged and available officially in Debian and NixOS.
+Some repos of interest are [md-toc](https://github.com/frnmst/md-toc) and [fpyutils](https://github.com/frnmst/fpyutils), both packaged and available officially in Debian and NixOS. md-toc's hardest implementation point is the porting of part of the [cmark C code](https://github.com/commonmark/cmark) to Python for handling markdown emphasis removal correctly. This is very tricky because of how typing and pointers in C and Python differ. The work is ongoing and unit tests now cover most cases correctly.
 
 ### Some feedback
 
-> Very happy to work with, having deep knowledge, and good proposal of workflow depending up on the requirements. on spot thinking and ideas, good debugging skills to identify problematic code. Kudos to his dedication and hardwork!!
+> Very happy to work with, having deep knowledge, and good proposal of workflow depending up on the requirements. On spot thinking and ideas, good debugging skills to identify problematic code. Kudos to his dedication and hard work!!
 
 > Great job with this project We are happy with the result and are already looking forward to launch.
 
