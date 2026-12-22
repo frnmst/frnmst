@@ -23,6 +23,8 @@ documentation](https://fiverr.com/franco_masotti), let's talk.
 
 Some repos of interest are [md-toc](https://github.com/frnmst/md-toc) and [fpyutils](https://github.com/frnmst/fpyutils), both packaged and available officially in Debian and NixOS. md-toc's hardest implementation point is the porting of part of the [cmark C code](https://github.com/commonmark/cmark) to Python for handling markdown emphasis removal correctly. This is very tricky because of how typing and pointers in C and Python differ. The work is ongoing and unit tests now cover most cases correctly.
 
+A new project which is more hardware oriented is [restmesh](https://github.com/frnmst/restmesh), a [Meshtastic](https://meshtastic.org/) REST API which can be used for automation and BBS-style commands. The hard part here is the unit testing which involves mocking the radio in different statuses. restmesh uses Valkey for temporary fast storage and is SQL-less.
+
 ### Some feedback
 
 > Very happy to work with, having deep knowledge, and good proposal of workflow depending up on the requirements. On spot thinking and ideas, good debugging skills to identify problematic code. Kudos to his dedication and hard work!!
